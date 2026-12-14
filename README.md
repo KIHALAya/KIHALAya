@@ -174,12 +174,6 @@ class Aya:
 
 </div>
 
----
-
-<div align="center">
-
-
-```
 
 ---
 
