@@ -38,7 +38,7 @@
 
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Purple%20Heart.png" width="30"/> Hi, I'm Aya 🖤
 
-### 🎀 AI Software Engineer | Community-Driven Builder | Problem Solver 🍒
+###  AI Infrastructure | Hybrid Cloud | Parallel & High-Performance Computing | Hardware-software co-design
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
 
@@ -70,7 +70,7 @@ class Aya:
 
 <div align="center">
 
-### 💖 Languages & Frameworks
+###  Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFB6C1?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-FF1493?style=for-the-badge&logo=typescript&logoColor=white)
@@ -126,11 +126,11 @@ class Aya:
 
 ---
 
-## 🍒 Featured Projects
+##  Featured Projects
 
 <div align="center">
 
-| 🎀 Project | 💻 Tech Stack | 🔗 Link |
+|  Project | 💻 Tech Stack | 🔗 Link |
 |------------|---------------|---------|
 | **AI-Driven Industrial Intelligence Agent** | LangGraph, LangChain, FastAPI, React, NextJS, Docker | [View →](https://github.com/YOUR_USERNAME/PROJECT) |
 | **AI Voice Agent for Moving Price Discovery** | LangGraph, Whisper, ElevenLabs, FastAPI, Streamlit | [View →](https://github.com/YOUR_USERNAME/PROJECT) |
@@ -178,13 +178,7 @@ class Aya:
 
 <div align="center">
 
-### 🖤 Fun Facts 🖤
-```
-🍒 Self-taught programmer since 15
-⚡ Balancing engineering classes + freelancing + hackathons
-🎀 Entrepreneurial mindset: automate smart, not just because you can
-💕 Mastered time management (exams + projects + clients = daily workout)
-✨ Community-driven open-source contributor
+
 ```
 
 ---
